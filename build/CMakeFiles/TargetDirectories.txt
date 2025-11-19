@@ -1,0 +1,3 @@
+/home/yyc/httpC++/build/CMakeFiles/outDebug.dir
+/home/yyc/httpC++/build/CMakeFiles/edit_cache.dir
+/home/yyc/httpC++/build/CMakeFiles/rebuild_cache.dir
